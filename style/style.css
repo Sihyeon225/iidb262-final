@@ -19,7 +19,7 @@ body {
 #poster-sketch {
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: -2;
   overflow: hidden;
   pointer-events: none;
   opacity: 0.5;
@@ -49,6 +49,12 @@ body {
 
 .title-first h1 {
   font-size: clamp(2rem, 14vw, 9.375rem);
+  /* font-family: "Rubik 80s Fade", system-ui;
+  font-weight: 400;
+  font-style: normal; */
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .title-row {
@@ -60,12 +66,19 @@ body {
 .title-second {
   flex: none;
   font-size: clamp(2rem, 14vw, 9.375rem);
+  /* font-family: "Rubik 80s Fade", system-ui;
+  font-weight: 400;
+  font-style: normal; */
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .slogan {
   min-width: 0;
   font-size: 70px;
-  font-weight: 400;
+  font-family: "Antonio", sans-serif;
+  font-weight: 100;
   line-height: 1.3;
   text-wrap: wrap;
 }
@@ -74,8 +87,9 @@ body {
   display: flex;
   align-items: flex-start;
   gap: 40px;
-  margin-block-start: 24px;
+  margin-block-start: 10px;
   font-size: 16px;
+  font-family: "Noto Sans", sans-serif;
 }
 
 .genre {
@@ -97,16 +111,23 @@ body {
 
 .meta-ko {
   font-size: 18px;
+  font-family: "Noto Sans KR", sans-serif;
   margin-bottom: 8px;
 }
 
 .meta-en {
   display: flex;
   flex-direction: column;
-  font-size: 70px;
+  font-size: 65px;
   line-height: 1.2;
   text-wrap: pretty;
+  font-family: "Noto Sans", sans-serif;
 
+  & #place {
+    /* font-family: "Rubik Pixels", system-ui;
+    font-weight: 400;
+    font-style: normal; */
+  }
   & p {
     margin: 0;
   }
@@ -116,10 +137,11 @@ body {
   position: absolute;
   margin: 0;
   font-family: monospace;
+  color: #b9b9b9;
   font-size: clamp(5px, 2vw, 12px);
-  transform: translate(0, -65px);
+  transform: translate(0, -50px);
   line-height: 1;
-  z-index: 1;
+  z-index: -1;
 }
 
 /* #mouse-trail {
