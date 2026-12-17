@@ -1,16 +1,5 @@
-html {
-  background-color: #000;
-}
-
 body {
-  position: relative;
   isolation: isolate;
-  display: flow-root;
-  min-height: 100vh;
-  background: #000 url("../assets/6-optimized.jpg") center / contain no-repeat;
-}
-
-/* body {
   background-size: cover;
   background-image: url("../assets/6.jpg");
   background-position: calc(50% + 250px) center;
@@ -18,7 +7,7 @@ body {
   position: relative;
   display: flow-root;
   background-color: #000;
-} */
+}
 
 .wrapper {
   color: #fff;
@@ -173,11 +162,11 @@ body {
 
 /* ===== 태블릿 (768px 이하) ===== */
 @media (max-width: 768px) {
-  /* body {
+  body {
     background-size: cover;
     background-position: center;
     background-attachment: scroll;
-  } */
+  }
 
   .title-first h1,
   .title-second {
