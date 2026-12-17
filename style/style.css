@@ -1,11 +1,17 @@
 body {
+  background-image: url("../assets/6-optimized.jpg");
+  background-color: #000;
+  background-repeat: no-repeat;
+  background-position: center;
   background-size: contain;
+  background-attachment: scroll;
+  /* background-size: cover;
   background-image: url("../assets/6.jpg");
   background-position: calc(50% + 250px) center;
   background-repeat: no-repeat;
   position: relative;
   display: flow-root;
-  background-color: #000;
+  background-color: #000; */
 }
 
 .wrapper {
@@ -161,11 +167,11 @@ body {
 
 /* ===== 태블릿 (768px 이하) ===== */
 @media (max-width: 768px) {
-  body {
+  /* body {
     background-size: cover;
     background-position: center;
     background-attachment: scroll;
-  }
+  } */
 
   .title-first h1,
   .title-second {
