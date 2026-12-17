@@ -2,13 +2,13 @@ body {
   position: relative;
   display: flow-root;
   background: #000;
+}
+
+.wrapper {
   background-image: url("../assets/6.jpg");
   background-size: 100% auto;
   background-position: calc(50% + 250px) center;
   background-repeat: no-repeat;
-}
-
-.wrapper {
   color: #fff;
   position: relative;
   isolation: isolate;
