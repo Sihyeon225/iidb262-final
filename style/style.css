@@ -1,7 +1,28 @@
 .wrapper {
+  position: relative;
+  isolation: isolate;
+  display: flow-root;
+  min-height: 100vh;
   margin-inline: auto;
   max-width: 90rem;
   padding-inline: 20px;
+}
+
+/* p5js 배경 */
+#poster-sketch {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  /* opacity: 0.24; */
+}
+
+#poster-sketch canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
 }
 
 /* .flow > *:has(+ *) {
@@ -64,7 +85,7 @@
 
 .meta {
   text-align: right;
-  transform: translate(-0px, 190px);
+  margin-block-start: 190px;
 }
 
 .meta-ko {
@@ -133,8 +154,7 @@
   }
 
   .meta {
-    margin-top: 200px;
-    transform: none;
+    margin-block-start: 200px;
   }
 
   .meta-ko {
