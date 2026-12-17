@@ -1,5 +1,5 @@
 body {
-  background-size: cover;
+  background-size: contain;
   background-image: url("../assets/6.jpg");
   background-position: calc(50% + 250px) center;
   background-repeat: no-repeat;
