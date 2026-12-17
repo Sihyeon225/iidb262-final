@@ -42,45 +42,6 @@ function draw() {
   }
 }
 
-// 점
-const poster = document.querySelector(".wrapper");
-const trail = document.querySelector("#mouse-trail");
-const spacing = 100; // 도트 사이 간격(px)
-let lastDot = null;
-
-function addDot(x, y) {
-  const dot = document.createElement("span");
-  dot.className = "mouse-dot";
-  dot.style.left = `${x}px`;
-  dot.style.top = `${y}px`;
-  trail.append(dot);
-  lastDot = { x, y };
-}
-
-poster.onmousemove = (event) => {
-  const area = trail.getBoundingClientRect();
-  const x = event.clientX - area.left;
-  const y = event.clientY - area.top;
-
-  if (lastDot === null) {
-    addDot(x, y);
-    return;
-  }
-
-  const start = lastDot;
-  const dx = x - start.x;
-  const dy = y - start.y;
-  const distance = Math.hypot(dx, dy);
-
-  for (let step = spacing; step <= distance; step += spacing) {
-    addDot(start.x + dx * (step / distance), start.y + dy * (step / distance));
-  }
-};
-
-poster.onmouseleave = () => {
-  lastDot = null;
-};
-
 // 네모 그리드
 const grid = document.querySelector("#square-grid");
 
@@ -101,9 +62,10 @@ new p5((p) => {
   p.draw = () => {
     const spacing = baseSpacing * Math.min(p.width / baseWidth, 1);
 
-    p.background(50);
+    // p.background(50);
+    p.clear();
     p.noStroke();
-    p.fill(0);
+    p.fill(0, 25); //투명도
 
     // 왼쪽 하단의 중심
     const radius = spacing / sizeFactor;
