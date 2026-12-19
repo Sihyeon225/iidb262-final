@@ -63,7 +63,8 @@ body {
   display: flex;
   align-items: flex-start;
   gap: 40px;
-  transform: translate(0, -30px);
+  /* transform: translateY(-20px); */
+  transform: translateY(clamp(-22px, -1vw, -3px));
 }
 
 .title-second {
